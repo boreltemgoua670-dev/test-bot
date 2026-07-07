@@ -1,1 +1,1 @@
-const DEPLOY_TOKEN_HEROKU = "HRKU-98a7b6c5-example-token";# test-bot
+const SECRET_API_KEY = "AIzaSyAzV123456_FAKE_KEY_FOR_TEST";# test-bot
