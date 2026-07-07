@@ -1,1 +1,1 @@
-# test-bot
+const SECRET_API_KEY = "AIzaSyAzV123456_FAKE_KEY_FOR_TEST";# test-bot
